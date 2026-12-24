@@ -1,0 +1,1 @@
+import{_ as a,o as s,c as t,a2 as i}from"./chunks/framework.BjWRbWez.js";const k=JSON.parse('{"title":"Adroit","description":"","frontmatter":{},"headers":[],"relativePath":"index.md","filePath":"index.md"}'),n={name:"index.md"};function o(d,e,r,l,h,p){return s(),t("div",null,[...e[0]||(e[0]=[i("",24)])])}const g=a(n,[["render",o]]);export{k as __pageData,g as default};

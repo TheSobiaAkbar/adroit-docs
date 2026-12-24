@@ -1,0 +1,1 @@
+import{_ as i,o as a,c as e,a2 as t}from"./chunks/framework.BjWRbWez.js";const c=JSON.parse('{"title":"Native ads","description":"","frontmatter":{},"headers":[],"relativePath":"native.md","filePath":"native.md"}'),n={name:"native.md"};function d(l,s,h,o,r,p){return a(),e("div",null,[...s[0]||(s[0]=[t("",57)])])}const E=i(n,[["render",d]]);export{c as __pageData,E as default};

@@ -1,0 +1,1 @@
+import{_ as a,o as i,c as s,a2 as t}from"./chunks/framework.BjWRbWez.js";const k=JSON.parse('{"title":"XML and Views","description":"","frontmatter":{},"headers":[],"relativePath":"xml.md","filePath":"xml.md"}'),n={name:"xml.md"};function d(o,e,h,l,r,p){return i(),s("div",null,[...e[0]||(e[0]=[t("",29)])])}const g=a(n,[["render",d]]);export{k as __pageData,g as default};

@@ -1,0 +1,1 @@
+import{_ as i,o as a,c as e,a2 as n}from"./chunks/framework.BjWRbWez.js";const c=JSON.parse('{"title":"Testing","description":"","frontmatter":{},"headers":[],"relativePath":"testing.md","filePath":"testing.md"}'),t={name:"testing.md"};function l(h,s,p,k,d,o){return a(),e("div",null,[...s[0]||(s[0]=[n("",26)])])}const E=i(t,[["render",l]]);export{c as __pageData,E as default};

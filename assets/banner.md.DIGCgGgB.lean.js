@@ -1,0 +1,1 @@
+import{_ as a,o as i,c as e,a2 as n}from"./chunks/framework.BjWRbWez.js";const c=JSON.parse('{"title":"Banner ads","description":"","frontmatter":{},"headers":[],"relativePath":"banner.md","filePath":"banner.md"}'),t={name:"banner.md"};function h(l,s,d,r,o,p){return i(),e("div",null,[...s[0]||(s[0]=[n("",33)])])}const E=a(t,[["render",h]]);export{c as __pageData,E as default};

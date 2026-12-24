@@ -1,0 +1,1 @@
+import{_ as i,o as e,c as a,a2 as t}from"./chunks/framework.BjWRbWez.js";const c=JSON.parse('{"title":"Splash screen","description":"","frontmatter":{},"headers":[],"relativePath":"splash.md","filePath":"splash.md"}'),n={name:"splash.md"};function h(l,s,p,o,r,d){return e(),a("div",null,[...s[0]||(s[0]=[t("",24)])])}const g=i(n,[["render",h]]);export{c as __pageData,g as default};
